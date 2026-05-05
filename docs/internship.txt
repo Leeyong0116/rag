@@ -1,0 +1,7 @@
+An AI Engineer Intern builds applications using artificial intelligence.
+Common tasks include building RAG systems, integrating LLM APIs, creating agents, working with vector databases, and deploying prototypes.
+
+A RAG system retrieves relevant information from documents before asking the language model to answer.
+This helps the model answer using project-specific or company-specific knowledge.
+
+PostgreSQL can be used with pgvector to store embeddings and perform vector similarity search.
